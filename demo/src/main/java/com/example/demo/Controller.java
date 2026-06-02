@@ -29,4 +29,9 @@ public class Controller {
             new Book("Information Technology","Omar","IT-1")
     );
     }
+
+    @GetMapping("greet")
+    public String greeting(@RequestParam String input){
+    return "HI " + input;
+    }
 }
